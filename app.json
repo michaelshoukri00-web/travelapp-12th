@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "12TH Travel",
+    "slug": "travelapp-12th",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "twelfthtravel",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mobilecommerce.travelapp12th",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera access is used for trip photos, boarding pass scanning, document capture, and AR landmark labels.",
+        "NSLocationWhenInUseUsageDescription": "Location access is used for maps, navigation, weather, journals, and nearby point labels.",
+        "NSPhotoLibraryUsageDescription": "Photo library access is used to attach trip photos and travel documents."
+      }
+    },
+    "android": {
+      "package": "com.mobilecommerce.travelapp12th",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-location",
+      "expo-media-library",
+      "expo-document-picker",
+      "expo-notifications",
+      "expo-font"
+    ],
+    "extra": {
+      "supabaseUrl": "$EXPO_PUBLIC_SUPABASE_URL",
+      "supabaseAnonKey": "$EXPO_PUBLIC_SUPABASE_ANON_KEY",
+      "weatherApiUrl": "$EXPO_PUBLIC_WEATHER_API_URL"
+    }
+  }
+}
